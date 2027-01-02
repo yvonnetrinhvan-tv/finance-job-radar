@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-01T08:10:39.619449+00:00",
+  "updated_at": "2027-01-02T07:41:38.464244+00:00",
   "queries": [
     "Arbeitnow structured public job feed"
   ],
   "job_count": 0,
   "diagnostics": {
-    "rss_results": 900,
+    "rss_results": 894,
     "rejected_url": 0,
-    "rejected_role": 900,
+    "rejected_role": 894,
     "accepted": 0
   },
   "source_hosts": {
     "www.arbeitnow.com": 300,
     "www.arbeitnow.co.uk": 150,
     "www.arbeitnow.fr": 150,
-    "www.arbeitnow.ch": 150,
+    "www.arbeitnow.ch": 144,
     "www.arbeitnow.nl": 150
   },
   "rejected_url_samples": [],
